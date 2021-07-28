@@ -1,3 +1,6 @@
+## Roadmap
+
+We are currently on `v1.8` release series. Every 7-10 days you will expect a new `minor` version available. 
 
 ## Versioning
 
