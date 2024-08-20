@@ -1,15 +1,18 @@
 ## Roadmap
 
-We are currently on v1.8 release series. Every 7-10 days you will expect a new minor version available. Our current release cycle is continuous and fast. During v1.8 you will expect stability, no breaking changes, and a small new feature set. The next planned releases are:
+The active development branch in GIT master is version __3.1__, this is the latest stable series.
 
-- v1.8.4: target date: August 06th, 2021
-- v1.8.3: target date: July 28th, 2021
-- v1.8.2: released on July 20th, 2021
+### Important dates
 
-Our primary area of focus on v1.8 are:
-
-- Metrics: we launched native metrics support. Expect new metrics collectors and improvements on our Prometheus-based output plugins.
-- Multiline: new core API for multiline handling, still being extended. This doesn't replace old multiline mechanisms (yet)
+- Aug 30, 2024 
+  - Master branch which reflects __3.1__ will be moved to it own branch with name `3.1`
+  - __3.2__ development begins. GIT master versioning are bumped to 3.2.
+- Oct 30, 2024
+  - Fluent Bit v3.2 release
+- Jan 30, 2024
+  - Until Jan 30, branch `3.1` receives only security updates. No more changes after that date.
+- March 20, 2025
+  - Fluent Bit v4 release
 
 ## Versioning
 
