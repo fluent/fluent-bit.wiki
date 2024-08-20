@@ -20,6 +20,13 @@ On every release cycle there are many enhancements and fixes in general. The fol
 
 ### Fluent Bit v3.2
 
+- Lower energy consumption: heavy profiling to reduce unnecessary calls.  
+- Higher performance: keep investing in higher-throughput at a lower cost. 
+- Simplified YAML configuration.
+- Add support for new Signal types:
+  - Blob
+  - Profiling
+
 ### Fluent Bit v4.0
 
 ## Versioning
