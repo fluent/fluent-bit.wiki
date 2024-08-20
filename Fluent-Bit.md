@@ -1,8 +1,10 @@
-Fluent Bit, provides you an efficient Telemetry Agent to manage your infrastructure data such as Logs, Metrics and Traces. 
+Fluent Bit offers an efficient Telemetry Agent to manage your infrastructure data, including logs, metrics, and traces.
 
-Our community of developers, works in a rapid-development cycle, working on general bug fixes but as well redefining and optimizing the experience for future workloads where performance, low cost energy and integration matters.
+Our community of developers operates on a rapid development cycle, not only addressing general bug fixes but also continuously redefining and optimizing the platform for future workloads where performance, energy efficiency, and seamless integrations are crucial.
 
-The following document describe the roadmap of the project from a very high-level perspective
+This document provides a high-level overview of the project's roadmap, outlining key milestones and the timelines our community is working toward.
+
+Please note that this document focuses on major new releases, which occur every three months. It does not include the more frequent weekly or bi-weekly updates that primarily address general fixes.
 
 ## Roadmap
 
