@@ -29,6 +29,9 @@ On every release cycle there are many enhancements and fixes in general. The fol
 
 ### Fluent Bit v4.0
 
+- [Zig](https://ziglang.org/) language support
+- Tracing: head and tail sampling
+ 
 ## Versioning
 
 Fluent Bit uses the concept of major and minor versions. As of July 2021, we are on the v1.8 release series. In this case, 1.8 is considered a major, and every major is released every 3 or 4 months.
