@@ -9,7 +9,7 @@ The active development branch in GIT master is version __3.1__, this is the late
   - __3.2__ development begins. GIT master versioning are bumped to 3.2.
 - Oct 30, 2024
   - Fluent Bit v3.2 release
-- Jan 30, 2024
+- Jan 30, 2024 
   - Until Jan 30, branch `3.1` receives only security updates. No more changes after that date.
 - March 20, 2025
   - Fluent Bit v4 release
@@ -18,7 +18,7 @@ The active development branch in GIT master is version __3.1__, this is the late
 
 On every release cycle there are many enhancements and fixes in general. The following list is a very high level view of what we will be ship. Note that this is not written in stone and might be adjusted based on project priorities.
 
-### Fluent Bit v3.2
+### Fluent Bit v3.2 ([milestone 61](https://github.com/fluent/fluent-bit/milestone/61))
 
 - Lower energy consumption: heavy profiling to reduce unnecessary calls.  
 - Higher performance: keep investing in higher-throughput at a lower cost. 
@@ -31,7 +31,7 @@ On every release cycle there are many enhancements and fixes in general. The fol
   - IBM s390x support
   - [QNX](https://blackberry.qnx.com/en)
 
-### Fluent Bit v4.0
+### Fluent Bit v4.0 ([milestone 62](https://github.com/fluent/fluent-bit/milestone/62))
 
 - [Zig](https://ziglang.org/) language support
 - Tracing: head and tail sampling
