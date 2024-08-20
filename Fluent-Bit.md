@@ -1,3 +1,9 @@
+Fluent Bit, provides you an efficient Telemetry Agent to manage your infrastructure data such as Logs, Metrics and Traces. 
+
+Our community of developers, works in a rapid-development cycle, working on general bug fixes but as well redefining and optimizing the experience for future workloads where performance, low cost energy and integration matters.
+
+The following document describe the roadmap of the project from a very high-level perspective
+
 ## Roadmap
 
 The active development branch in GIT master is version __3.1__, this is the latest stable series.
