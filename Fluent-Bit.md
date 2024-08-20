@@ -16,6 +16,8 @@ The active development branch in GIT master is version __3.1__, this is the late
 
 ## What's coming ?
 
+On every release cycle there are many enhancements and fixes in general. The following list is a very high level view of what we will be ship. Note that this is not written in stone and might be adjusted based on project priorities.
+
 ### Fluent Bit v3.2
 
 ### Fluent Bit v4.0
