@@ -26,6 +26,10 @@ On every release cycle there are many enhancements and fixes in general. The fol
 - Add support for new Signal types:
   - Blob
   - Profiling
+- Metrics metadata handling
+- Platforms and Architectures: 
+  - IBM s390x support
+  - [QNX](https://blackberry.qnx.com/en)
 
 ### Fluent Bit v4.0
 
