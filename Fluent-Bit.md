@@ -12,6 +12,8 @@ The active development branch in GIT master is version __3.1__, this is the late
 
 ### Important dates
 
+> The release schedule is not fixed and is accommodated based on new upcoming features coming from different individuals and companies contributing to the project.
+
 - Aug 30, 2024 
   - Master branch which reflects __3.1__ will be moved to it own branch with name `3.1`
   - __3.2__ development begins. GIT master versioning are bumped to 3.2.
@@ -49,4 +51,3 @@ On every release cycle there are many enhancements and fixes in general. The fol
 Fluent Bit uses the concept of major and minor versions. As of August 2024, we are on the v3.1 release series. In this case, 3.1 is considered a major, and every major is released every 3 or 4 months.
 
 
-> The release schedule is not fixed and is accommodated based on new upcoming features coming from different individuals and companies contributing to the project.
