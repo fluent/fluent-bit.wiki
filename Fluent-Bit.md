@@ -14,6 +14,12 @@ The active development branch in GIT master is version __3.1__, this is the late
 - March 20, 2025
   - Fluent Bit v4 release
 
+## What's coming ?
+
+### Fluent Bit v3.2
+
+### Fluent Bit v4.0
+
 ## Versioning
 
 Fluent Bit uses the concept of major and minor versions. As of July 2021, we are on the v1.8 release series. In this case, 1.8 is considered a major, and every major is released every 3 or 4 months.
