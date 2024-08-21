@@ -48,7 +48,7 @@ On every release cycle there are many enhancements and fixes in general. The fol
 
 - [Zig](https://ziglang.org/) language support
 - Tracing: head and tail sampling
-- character encoding: Using tut8e or other non-ASCII encoding support libraries to support CJK code point (plus Southeastern asia languages, such as thai: ISO-8859-11 if possible) translation. 
+- character encoding: Using tut8e or other non-ASCII encoding support libraries to support CJK code point, GBK and ShiftJIS (plus Southeastern asia languages, such as thai: ISO-8859-11 if possible) translation. 
 - WIP...
  
 ## Versioning
