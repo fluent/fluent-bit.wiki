@@ -49,6 +49,7 @@ On every release cycle there are many enhancements and fixes in general. The fol
 - [Zig](https://ziglang.org/) language support
 - Tracing: head and tail sampling
 - character encoding: Using tut8e or other non-ASCII encoding support libraries to support CJK code point, GBK and ShiftJIS (plus Southeastern asia languages, such as thai: ISO-8859-11 if possible) translation. 
+- windows: Read system certificates by user specified conditions: logical store name or thumbprint of certificates 
 - WIP...
  
 ## Versioning
