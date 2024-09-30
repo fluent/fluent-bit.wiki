@@ -23,8 +23,8 @@ The active development branch in GIT master is version __3.1__, this is the late
 - [ ] Oct 30, 2024
   - Fluent Bit v3.2 release
 - [x] Aug 30, 2024 
-  - [ ] Master branch which reflects __3.1__ will be moved to it own branch with name `3.1`
-  - [ ] __3.2__ development begins. GIT master versioning are bumped to `3.2`.
+  - [x] Master branch which reflects __3.1__ will be moved to it own branch with name `3.1`
+  - [x] __3.2__ development begins. GIT master versioning are bumped to `3.2`.
 
 
 ## What's coming ?
