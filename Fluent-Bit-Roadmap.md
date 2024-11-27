@@ -62,6 +62,6 @@ On every release cycle there are many enhancements and fixes in general. The fol
 
 ## Versioning
 
-Fluent Bit uses the concept of major and minor versions. As of August 2024, we are on the v3.1 release series. In this case, 3.1 is considered a major, and every major is released every 3 or 4 months.
+Fluent Bit uses the concept of major and minor versions. As of November 2024, we are on the v3.2 release series. In this case, 3.2 is considered a major, and every major is released every 3 or 4 months.
 
 
