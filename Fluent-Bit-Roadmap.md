@@ -20,7 +20,7 @@ The active development branch in GIT master is version __3.2__, the latest stabl
   - Fluent Bit v4 __CODE FREEZE__
     - only minor bug fixes 
     - no new functionality or new things can be added after this date
-- [ ] Jan 30, 2024 
+- [ ] Jan 30, 2025 
   - Until Jan 30, branch `3.1` receives only security updates. No more changes after that date.
 - [ ] Dec 20, 2024
   - __4.0__ development begins. GIT master versioning are bumped to `4.0`.
