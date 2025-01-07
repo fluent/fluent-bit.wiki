@@ -8,7 +8,7 @@ Just so you know, this document focuses on major new releases, which happen ever
 
 ## Roadmap
 
-The active development branch in GIT master is version __3.2__, the latest stable series.
+The active development branch in GIT master is version __4.0__.
 
 ### Important dates
 
