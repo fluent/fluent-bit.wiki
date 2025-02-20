@@ -16,11 +16,11 @@ The active development branch in GIT master is version __4.0__.
 
 - [ ] April 01, 2025 ([Observability Day @ KubeCon Europe 2025](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/observability-day/))
   - Fluent Bit v4 __Official Release__
-- [ ] March 13, 2025
+- [ ] March 23, 2025
   - Fluent Bit v4 __CODE FREEZE__
     - only minor bug fixes 
     - no new functionality or new things can be added after this date
-- [ ] Jan 30, 2025 
+- [x] Jan 30, 2025 
   - Until Jan 30, branch `3.1` receives only security updates. No more changes after that date.
 - [x] Dec 30, 2024
   - __4.0__ development begins. GIT master versioning are bumped to `4.0`.
@@ -38,8 +38,9 @@ On every release cycle there are many enhancements and fixes in general. The fol
 
 ### Fluent Bit v4.0 ([milestone 62](https://github.com/fluent/fluent-bit/milestone/62))
 
+- Processors: conditional logic
 - [Zig](https://ziglang.org/) language support
-- Tracing: head and tail sampling
+- Tracing: tail sampling
 - character encoding: Using tut8e or other non-ASCII encoding support libraries to support CJK code point, GBK and ShiftJIS (plus Southeastern asia languages, such as thai: ISO-8859-11 if possible) translation. 
 - windows: Read system certificates by user specified conditions: logical store name or thumbprint of certificates 
 - Fluent Bit Logs input plugin: capture internal Fluent Bit logs (rather than ingest+parse) in similar way to Fluent Bit Metrics for downstream usage in filters/processors/outputs.
