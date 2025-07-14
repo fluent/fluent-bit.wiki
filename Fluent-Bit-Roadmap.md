@@ -19,7 +19,7 @@ The active development branch in `git master` is version __4.1__.
 > The release schedule is flexible and adjusts based on contributions and upcoming feature priorities.
 
 - [ ] **Sep 15, 2025** – Fluent Bit v4.1
-  - Jaeger Remote Sampling (pull / publish)
+
 - [x] **April 01, 2025** – [Observability Day @ KubeCon Europe 2025](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/observability-day/)
   - Fluent Bit v4 __Official Release__
 - [x] **March 23, 2025** – Fluent Bit v4 __CODE FREEZE__
@@ -41,6 +41,12 @@ Each release cycle includes dozens of enhancements and fixes. Below is a high-le
 
 ### Fluent Bit v4.1 ([milestone 83](https://github.com/fluent/fluent-bit/milestone/83)) 
 
+- Extended internal pipeline metrics
+- Refactoring of interfaces
+  - OpenTelemetry
+  - Kubernetes
+- Metrics conversion
+- Jaeger Remote Sampling (pull / publish) (Golang plugin)
 - WIP
 
 ---
