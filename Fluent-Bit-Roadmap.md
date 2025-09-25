@@ -12,7 +12,7 @@ This document provides a high-level overview of the project's roadmap, outlining
 
 ## Roadmap
 
-The active development branch in `git master` is version __4.1__.
+The active development branch in `git master` is version __4.2__.
 
 ### Important Dates
 
