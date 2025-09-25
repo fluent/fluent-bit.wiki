@@ -43,13 +43,15 @@ Each release cycle includes dozens of enhancements and fixes. Below is a high-le
 
 ### Fluent Bit v4.1 ([milestone 83](https://github.com/fluent/fluent-bit/milestone/83)) 
 
+- JSON parsing performance improvements (SIMD)
+- Tail parsing performance improvements (SIMD)
 - Extended internal pipeline metrics
 - Refactoring of interfaces
   - OpenTelemetry
   - Kubernetes
 - Metrics conversion
-- Jaeger Remote Sampling (pull / publish) (Golang plugin)
-- WIP
+- Jaeger Remote Sampling (pull / publish) (External Golang plugin)
+- others
 
 ---
 
