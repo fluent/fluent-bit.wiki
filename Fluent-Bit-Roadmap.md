@@ -41,7 +41,17 @@ The active development branch in `git master` is version __4.2__.
 
 Each release cycle includes dozens of enhancements and fixes. Below is a high-level view of key initiatives in progress or recently completed.
 
-### Fluent Bit v4.1 ([milestone 83](https://github.com/fluent/fluent-bit/milestone/83)) 
+### Fluent Bit v4.2 ([milestone 83](https://github.com/fluent/fluent-bit/milestone/90)) 
+
+- Flexible routing (metadata aware)
+- Routing Metrics
+- Performance improvements
+
+---
+
+### Previous Releases
+
+#### Fluent Bit v4.1 ([milestone 83](https://github.com/fluent/fluent-bit/milestone/83)) 
 
 - JSON parsing performance improvements (SIMD)
 - Tail parsing performance improvements (SIMD)
@@ -52,10 +62,6 @@ Each release cycle includes dozens of enhancements and fixes. Below is a high-le
 - Metrics conversion
 - Jaeger Remote Sampling (pull / publish) (External Golang plugin)
 - others
-
----
-
-### Previous Releases
 
 #### Fluent Bit v4.0 ([milestone 62](https://github.com/fluent/fluent-bit/milestone/62))
 
