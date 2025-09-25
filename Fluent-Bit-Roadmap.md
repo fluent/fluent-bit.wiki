@@ -18,6 +18,8 @@ The active development branch in `git master` is version __4.1__.
 
 > The release schedule is flexible and adjusts based on contributions and upcoming feature priorities.
 
+- [ ] **Nov 09, 2025**
+  - Fluent Bit v4.2 __Official Release__
 - [x] **Sep 25, 2025** 
   - Fluent Bit v4.1 __Official Release__: https://fluentbit.io/announcements/v4.1.0/
 - [x] **April 01, 2025** – [Observability Day @ KubeCon Europe 2025](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/observability-day/)
