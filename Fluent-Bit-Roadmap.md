@@ -46,6 +46,7 @@ Each release cycle includes dozens of enhancements and fixes. Below is a high-le
 - Flexible routing (metadata aware)
 - Routing Metrics
 - Performance improvements
+- Memory Allocator: look for a replacement for Jemalloc since it's not receiving updates, but while is stable it don't support ARM64 (64kb page sizes)
 
 ---
 
