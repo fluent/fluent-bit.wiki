@@ -14,6 +14,13 @@ This document provides a high-level overview of the project's roadmap, outlining
 
 The active development branch in `git master` is version __4.2__.
 
+### Release Timing Note (Updated on Oct, 2025)
+
+Due to the extended development and testing period of Fluent Bit v4.1, the time window between the v4.1 and v4.2 releases is shorter than usual.
+
+This adjustment ensures that upcoming features originally targeted for v4.1—but deferred for stability reasons—can now land sooner under the v4.2 cycle.
+As a result, v4.2 development started immediately after the 4.1 release, and its release cadence is intentionally tighter than the typical quarterly cycle.
+
 ### Important Dates
 
 > The release schedule is flexible and adjusts based on contributions and upcoming feature priorities.
