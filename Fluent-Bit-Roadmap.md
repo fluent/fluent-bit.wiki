@@ -12,9 +12,9 @@ This document provides a high-level overview of the project's roadmap, outlining
 
 ## Roadmap
 
-The active development branch in `git master` is version __4.2__.
+The active development branch in `git master` is version __5.0__.
 
-### Release Timing Note (Updated on Oct, 2025)
+### Release Timing Note (Updated on Feb, 2026)
 
 Due to the extended development and testing period of Fluent Bit v4.1, the time window between the v4.1 and v4.2 releases is shorter than usual.
 
@@ -25,9 +25,11 @@ As a result, v4.2 development started immediately after the 4.1 release, and its
 
 > The release schedule is flexible and adjusts based on contributions and upcoming feature priorities.
 
-- [ ] **Nov 09, 2025**
+- [ ] **Mar 23, 2026**
+  - Fluent Bit v5.0 __Official Release__
+- [x] **Nov 09, 2025**
   - Fluent Bit v4.2 __Official Release__
-- [ ] **Oct 17, 2025**
+- [x] **Oct 17, 2025**
   - branch `master` (formerly v4.1) branched off as `4.1`
   - branch `master` now represents 4.2 (dev)
 - [x] **Sep 25, 2025** 
@@ -50,6 +52,13 @@ As a result, v4.2 development started immediately after the 4.1 release, and its
 ## What’s Coming?
 
 Each release cycle includes dozens of enhancements and fixes. Below is a high-level view of key initiatives in progress or recently completed.
+
+### Fluent Bit v5.0 ([milestone 93](https://github.com/fluent/fluent-bit/milestone/93)) 
+
+- Overall performance improvements (data encoding, processors)
+- New Zig SDK for components like input, processors and outputs
+- Stronger OpenTelemetry readiness, including improvements across logs, metrics, traces, and profiles handling.
+- Improved reliability and operational behavior around backpressure, buffering, and secure auth flows.
 
 ### Fluent Bit v4.2 ([milestone 83](https://github.com/fluent/fluent-bit/milestone/90)) 
 
