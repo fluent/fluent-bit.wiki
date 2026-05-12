@@ -1,5 +1,3 @@
-# Fluent Bit Roadmap
-
 Fluent Bit offers an efficient Telemetry Agent to manage your infrastructure data, including logs, metrics, and traces.
 
 Our community of developers operates on a rapid development cycle, addressing general bug fixes and continuously redefining and optimizing the platform for future workloads—where performance, energy efficiency, and seamless integrations are crucial.
