@@ -12,20 +12,28 @@ This document provides a high-level overview of the project's roadmap, outlining
 
 ## Roadmap
 
-The active development branch in `git master` is version __5.0__.
+The active development branch in `git master` is currently version __5.0__.
 
-### Release Timing Note (Updated on Feb, 2026)
+Fluent Bit v5.0 is considered stable and continues to receive active maintenance through the `5.0.x` release series, including bug fixes, performance improvements, and selected minor feature enhancements.
 
-Due to the extended development and testing period of Fluent Bit v4.1, the time window between the v4.1 and v4.2 releases is shorter than usual.
+A dedicated `5.0` branch is expected to be created soon as the project gradually transitions development focus toward __5.1__.
 
-This adjustment ensures that upcoming features originally targeted for v4.1—but deferred for stability reasons—can now land sooner under the v4.2 cycle.
-As a result, v4.2 development started immediately after the 4.1 release, and its release cadence is intentionally tighter than the typical quarterly cycle.
+### Release Timing Note (Updated on May, 2026)
+
+Following the Fluent Bit v5.0 release, the project continues active development through the `5.0.x` series while preparing the transition toward v5.1.
+
+As part of this process, a dedicated `5.0` maintenance branch is expected to be created soon, allowing `master` to progressively become the development branch for v5.1 while preserving stability and fast patch delivery for existing v5.0 users.
 
 ### Important Dates
 
 > The release schedule is flexible and adjusts based on contributions and upcoming feature priorities.
 
-- [ ] **Mar 23, 2026**
+- [ ] **Jul 31, 2026**
+  - Fluent Bit v5.1 __Official Release__
+- [ ] **TBD (Q2 2026)**
+  - branch `master` (formerly v5.0) branched off as `5.0`
+  - branch `master` begins v5.1 development
+- [x] **Mar 23, 2026**
   - Fluent Bit v5.0 __Official Release__
 - [x] **Nov 09, 2025**
   - Fluent Bit v4.2 __Official Release__
@@ -52,6 +60,13 @@ As a result, v4.2 development started immediately after the 4.1 release, and its
 ## What’s Coming?
 
 Each release cycle includes dozens of enhancements and fixes. Below is a high-level view of key initiatives in progress or recently completed.
+
+### Fluent Bit v5.1 ([milestone TBD](https://github.com/fluent/fluent-bit/milestones))
+
+- Expanded processor ecosystem and pipeline optimizations
+- Continued OpenTelemetry interoperability improvements
+- Reliability and performance enhancements across the telemetry pipeline
+- Additional operational visibility and diagnostics improvements
 
 ### Fluent Bit v5.0 ([milestone 93](https://github.com/fluent/fluent-bit/milestone/93)) 
 
@@ -109,6 +124,6 @@ Each release cycle includes dozens of enhancements and fixes. Below is a high-le
 
 ## Versioning
 
-Fluent Bit follows a structured versioning model with **major versions** (e.g., 4.0, 4.1, 4.2) released every 3–4 months. Patch releases are issued more frequently to address bugs, regressions, or critical updates.
+Fluent Bit follows a structured versioning model with **major versions** (e.g., 4.0, 4.1, 4.2, 5.0, 5.1) released every 3–4 months. Patch releases are issued more frequently to address bugs, regressions, or critical updates.
 
 To learn which versions are currently maintained and the support lifecycle of each, visit our [MAINTENANCE.md](https://github.com/fluent/fluent-bit/blob/master/MAINTENANCE.md).
