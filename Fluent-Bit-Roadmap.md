@@ -1,127 +1,113 @@
-Fluent Bit offers an efficient Telemetry Agent to manage your infrastructure data, including logs, metrics, and traces.
+Fluent Bit is a lightweight telemetry agent for collecting, processing, and routing logs, metrics, and traces. The project focuses on performance, resource efficiency, and interoperability across Kubernetes, cloud, and on-premises environments.
 
-Our community of developers operates on a rapid development cycle, addressing general bug fixes and continuously redefining and optimizing the platform for future workloads—where performance, energy efficiency, and seamless integrations are crucial.
+This page tracks upcoming milestones, the current stable release, and highlights from previous releases.
 
-This document provides a high-level overview of the project's roadmap, outlining key milestones and the timelines our community is working toward.
-
-> 💡 For version-specific maintenance information, including which branches are actively maintained and by whom, see our [MAINTENANCE.md](https://github.com/fluent/fluent-bit/blob/master/MAINTENANCE.md).
+> For supported branches, maintainers, maintenance windows, and backport policies, see [MAINTENANCE.md](https://github.com/fluent/fluent-bit/blob/master/MAINTENANCE.md) and the [security policy](https://github.com/fluent/fluent-bit/security/policy).
 
 ---
 
 ## Roadmap
 
-The active development branch in `git master` is currently version __5.0__.
-
-Fluent Bit v5.0 is considered stable and continues to receive active maintenance through the `5.0.x` release series, including bug fixes, performance improvements, and selected minor feature enhancements.
-
-A dedicated `5.0` branch is expected to be created soon as the project gradually transitions development focus toward __5.1__.
-
-### Release Timing Note (Updated on May, 2026)
-
-Following the Fluent Bit v5.0 release, the project continues active development through the `5.0.x` series while preparing the transition toward v5.1.
-
-As part of this process, a dedicated `5.0` maintenance branch is expected to be created soon, allowing `master` to progressively become the development branch for v5.1 while preserving stability and fast patch delivery for existing v5.0 users.
+Fluent Bit **v6.0** is the next major release. We’re targeting [KubeCon + CloudNativeCon Europe 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/) in Barcelona, Spain. Fluent Bit **v5.2** is the current stable release series.
 
 ### Important Dates
 
-> The release schedule is flexible and adjusts based on contributions and upcoming feature priorities.
+> Upcoming release dates are targets and may change as the release scope takes shape.
 
-- [ ] **Jul 31, 2026**
-  - Fluent Bit v5.1 __Official Release__
-- [ ] **TBD (Q2 2026)**
-  - branch `master` (formerly v5.0) branched off as `5.0`
-  - branch `master` begins v5.1 development
-- [x] **Mar 23, 2026**
-  - Fluent Bit v5.0 __Official Release__
-- [x] **Nov 09, 2025**
-  - Fluent Bit v4.2 __Official Release__
-- [x] **Oct 17, 2025**
-  - branch `master` (formerly v4.1) branched off as `4.1`
-  - branch `master` now represents 4.2 (dev)
-- [x] **Sep 25, 2025** 
-  - Fluent Bit v4.1 __Official Release__: https://fluentbit.io/announcements/v4.1.0/
-- [x] **April 01, 2025** – [Observability Day @ KubeCon Europe 2025](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/observability-day/)
-  - Fluent Bit v4 __Official Release__
-- [x] **March 23, 2025** – Fluent Bit v4 __CODE FREEZE__
-  - Only minor bug fixes permitted after this date
-- [x] **Jan 30, 2025**
-  - Final day for `3.1` branch to receive security updates
-- [x] **Dec 30, 2024**
-  - __v4.0__ development begins; `master` version bumped to 4.0
-- [x] **Nov 10, 2024** – Fluent Bit v3.2 release
-- [x] **Aug 30, 2024**
-  - `master` (formerly v3.1) branched off as `3.1`
-  - `master` now begins v3.2 development
+- [ ] **March 15–18, 2027** — Target release window for Fluent Bit v6.0 at KubeCon + CloudNativeCon Europe in Barcelona.
+- [x] **November 2026** — Fluent Bit v5.2 introduced at [KubeCon North America](https://fluentbit.io/events/kubecon-na-2026/) in Salt Lake City.
+- [x] **August 5, 2026** — [Fluent Bit v5.1.0 released](https://fluentbit.io/announcements/v5.1.0/).
+- [x] **March 24, 2026** — [Fluent Bit v5.0.0 released](https://fluentbit.io/announcements/v5.0.0/).
 
 ---
 
 ## What’s Coming?
 
-Each release cycle includes dozens of enhancements and fixes. Below is a high-level view of key initiatives in progress or recently completed.
+### Fluent Bit v6.0
 
-### Fluent Bit v5.1 ([milestone TBD](https://github.com/fluent/fluent-bit/milestones))
+- **OpenTelemetry Arrow protocol support.** Add support for exchanging telemetry over OpenTelemetry Arrow, enabling Fluent Bit to interoperate with pipelines that use Apache Arrow for columnar transport.
+- **Lightweight data transformation with CFL views.** Build a transformation mechanism on top of CFL data structure views so processors can access and update the fields they need with fewer copies and less repeated decoding and encoding. Measure CPU usage, memory usage, and throughput with both memory and filesystem buffering.
+- **Fluent Bit Studio for configuration testing and deployment.** Extend [Fluent Bit Studio](https://studio.fluentbit.io/) so users can build configurations, run them against sample telemetry using Fluent Bit’s WebAssembly runtime, inspect pipeline output, and export tested configurations for deployment.
 
-- Expanded processor ecosystem and pipeline optimizations
-- Continued OpenTelemetry interoperability improvements
-- Reliability and performance enhancements across the telemetry pipeline
-- Additional operational visibility and diagnostics improvements
-
-### Fluent Bit v5.0 ([milestone 93](https://github.com/fluent/fluent-bit/milestone/93)) 
-
-- Overall performance improvements (data encoding, processors)
-- New Zig SDK for components like input, processors and outputs
-- Stronger OpenTelemetry readiness, including improvements across logs, metrics, traces, and profiles handling.
-- Improved reliability and operational behavior around backpressure, buffering, and secure auth flows.
-
-### Fluent Bit v4.2 ([milestone 83](https://github.com/fluent/fluent-bit/milestone/90)) 
-
-- Flexible routing (metadata aware)
-- Routing Metrics
-- Performance improvements
-- Memory Allocator: look for a replacement for Jemalloc since it's not receiving updates, but while is stable it don't support ARM64 (64kb page sizes)
+We’ll share details on protocol coverage, benchmarks, release candidates, and upgrade guidance as the release scope takes shape. Follow [GitHub milestones](https://github.com/fluent/fluent-bit/milestones) for development progress.
 
 ---
 
-### Previous Releases
+## Current Stable Release
 
-#### Fluent Bit v4.1 ([milestone 83](https://github.com/fluent/fluent-bit/milestone/83)) 
+### Fluent Bit v5.2
 
-- JSON parsing performance improvements (SIMD)
-- Tail parsing performance improvements (SIMD)
-- Extended internal pipeline metrics
-- Refactoring of interfaces
-  - OpenTelemetry
-  - Kubernetes
-- Metrics conversion
-- Jaeger Remote Sampling (pull / publish) (External Golang plugin)
-- others
+Fluent Bit 5.2 added typed scripting, accelerated OpenTelemetry log pipelines, and improved buffering and delivery under backpressure.
 
-#### Fluent Bit v4.0 ([milestone 62](https://github.com/fluent/fluent-bit/milestone/62))
+- **Fluent Typed Scripting (FTS).** Added a native processor that runs Lua policies on logs, metrics, and traces while preserving typed values and OpenTelemetry context.
+- **Faster OpenTelemetry log processing.** Optimized OTLP JSON and Protobuf paths and combined compatible Content Modifier operations into a single pass. In the published memory-buffered OTLP/HTTP JSON benchmark, adding one log attribute with native Content Modifier reached 1.50 million records per second, 7.2× the throughput of 5.1 for that workload.
+- **More efficient filesystem buffering.** Reduced disk allocation for low-volume streams and processed large log buffers in bounded windows.
+- **Destination-aware throttling.** HTTP, OpenTelemetry, Elasticsearch, and OpenSearch outputs can pause delivery to busy destinations and honor supported retry hints. Waiting through a cooldown does not consume retry attempts.
+- **System logs in OpenTelemetry format.** Added `journald_otel` to map systemd journal records to OpenTelemetry logs with severity, host, and process information.
+- **Experimental browser SDK and Fluent Bit Studio beta.** The WebAssembly SDK runs Fluent Bit in the browser. The [Fluent Bit Studio beta](https://studio.fluentbit.io/) lets users build and try pipelines in the browser.
 
-- Processors: conditional logic
-- [Zig](https://ziglang.org/) language support
-- Tracing: tail sampling
-- Character encoding: support for CJK, GBK, Shift-JIS, and Thai (ISO-8859-11)
-- Windows: support for reading system certificates based on user-specified conditions
-- Internal logs input plugin: capture Fluent Bit logs for processing like metrics
+[Release notes](https://fluentbit.io/announcements/) · [KubeCon North America release overview and benchmarks](https://fluentbit.io/events/kubecon-na-2026/)
 
-#### Fluent Bit v3.2 ([milestone 61](https://github.com/fluent/fluent-bit/milestone/61))
+---
 
-- Energy optimizations via deep profiling
-- Performance improvements
-- Simplified YAML configuration
-- Support for new signal types:
-  - Blob
-  - Profiling
-- Enhanced metrics metadata handling
-- Platform support:
-  - IBM s390x
-  - [QNX](https://blackberry.qnx.com/en)
+## Previous Releases
+
+### Fluent Bit v5.1
+
+Fluent Bit 5.1 expanded multi-worker ingestion, added integrations, and improved reliability across the telemetry pipeline.
+
+- **Multi-worker network ingestion.** Added opt-in listener concurrency for TCP, UDP, Forward, TCP Syslog, and HTTP-based inputs, with bounded queues and metrics for ingress pressure.
+- **Faster batched ingestion.** Reduced allocation and record-counting overhead for OTLP/HTTP Protobuf logs and batched packed Forward frames before handing them off to the engine.
+- **New integrations.** Added Google Cloud Storage output and Event Tracing for Windows input. Extended GPU metrics with NVIDIA NVML support, including MIG and per-process metrics.
+- **Expanded output formats.** Added Apache Arrow and Parquet output for Amazon S3. Across the series, Kafka gained Avro and optional Protobuf serialization with Confluent Schema Registry integration.
+- **Transport and security.** Added FIPS mode, certificate reloading, HTTPS proxy support, and DTLS for Syslog. Later 5.1 updates added TLS certificate revocation checks and stronger ingestion resource limits.
+- **5.1.x reliability and integrations.** Maintenance releases improved storage-limit enforcement, partial bulk retries for Elasticsearch and OpenSearch, replay of persisted trace chunks, Tail log rotation, and shutdown under load. They also added built-in JSON multiline parsing, Google Cloud Storage Workload Identity Federation, and Google SecOps Chronicle API support.
+
+[5.1.0 release notes](https://fluentbit.io/announcements/v5.1.0/) · [5.1.x release history](https://fluentbit.io/announcements/) · [5.1 upgrade notes](https://docs.fluentbit.io/manual/5.1/installation/upgrade_notes)
+
+### Fluent Bit v5.0 ([milestone 93](https://github.com/fluent/fluent-bit/milestone/93))
+
+- Improved HTTP ingestion concurrency and pipeline performance.
+- Expanded OpenTelemetry support across logs, metrics, traces, and profiles.
+- Added processing and compression capabilities and expanded OAuth2 support.
+- Improved backpressure handling, buffering, and pipeline diagnostics.
+
+[5.0.0 release notes](https://fluentbit.io/announcements/v5.0.0/)
+
+### Fluent Bit v4.2 ([milestone 90](https://github.com/fluent/fluent-bit/milestone/90))
+
+- Metadata-aware routing and routing metrics.
+- Pipeline performance improvements.
+- The roadmap also tracked an investigation into allocator alternatives for ARM64 systems with 64 KiB pages.
+
+### Fluent Bit v4.1 ([milestone 83](https://github.com/fluent/fluent-bit/milestone/83))
+
+- SIMD performance improvements for JSON and Tail parsing.
+- Expanded internal pipeline metrics and added metrics conversion.
+- Refactored OpenTelemetry and Kubernetes interfaces.
+- Jaeger Remote Sampling with pull and publish support through an external Go plugin.
+
+### Fluent Bit v4.0 ([milestone 62](https://github.com/fluent/fluent-bit/milestone/62))
+
+- Conditional logic for processors and tail sampling for traces.
+- [Zig](https://ziglang.org/) language support.
+- Additional character encoding support, including CJK encodings, GBK, Shift-JIS, and ISO-8859-11 for Thai.
+- Windows system certificate selection based on user-defined conditions.
+- An input plugin for processing Fluent Bit’s own logs through the pipeline.
+
+### Fluent Bit v3.2 ([milestone 61](https://github.com/fluent/fluent-bit/milestone/61))
+
+- Performance and energy-efficiency improvements informed by profiling.
+- Simplified YAML configuration and improved metrics metadata handling.
+- Blob and profiling support.
+- Support for IBM s390x and [QNX](https://blackberry.qnx.com/en).
+
+See the [release notes archive](https://fluentbit.io/announcements/) for the complete release history.
 
 ---
 
 ## Versioning
 
-Fluent Bit follows a structured versioning model with **major versions** (e.g., 4.0, 4.1, 4.2, 5.0, 5.1) released every 3–4 months. Patch releases are issued more frequently to address bugs, regressions, or critical updates.
+Major releases advance the first version number, such as 5.0 to 6.0. Minor releases deliver features within a major series, such as 5.1 to 5.2. Patch releases provide bug fixes, regression fixes, security updates, and selected low-risk improvements.
 
-To learn which versions are currently maintained and the support lifecycle of each, visit our [MAINTENANCE.md](https://github.com/fluent/fluent-bit/blob/master/MAINTENANCE.md).
+See [MAINTENANCE.md](https://github.com/fluent/fluent-bit/blob/master/MAINTENANCE.md) for the support lifecycle of each release series.
